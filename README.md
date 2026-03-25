@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Java Beginner Projects - University Assignments
 
 ## Overview
